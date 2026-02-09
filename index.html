@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Báo tường lớp 12A7</title>
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #dbeafe, #fdf2f8);
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            animation: zoomIn 1.2s ease;
+        }
+
+        /* TIÊU ĐỀ CHÍNH */
+        h1 {
+            text-align: center;
+            font-size: 44px;
+            background: linear-gradient(270deg, #7f00ff, #e100ff, #7f00ff);
+            background-size: 400% 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientMove 4s infinite, bounce 2s infinite;
+        }
+
+        h2 {
+            text-align: center;
+            color: #1e3a8a;
+            animation: slideDown 1.2s ease;
+        }
+
+        h3 {
+            color: #6d28d9;
+            animation: glow 1.8s infinite alternate;
+        }
+
+        /* NỘI DUNG */
+        p {
+            text-align: justify;
+            line-height: 1.8;
+            color: #334155;
+            animation: fadeUp 1.5s ease;
+        }
+
+        hr {
+            margin: 25px 0;
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, #a78bfa, #ec4899);
+        }
+
+        /* ẢNH */
+        .images {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .images img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: transform 0.4s, box-shadow 0.4s;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .images img:hover {
+            transform: scale(1.1) rotate(1deg);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.35);
+        }
+
+        /* VIDEO */
+        .video-box {
+            margin-top: 20px;
+            animation: fadeUp 1.8s ease;
+        }
+
+        iframe {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.35);
+        }
+
+        /* FORM */
+        .form-box {
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 2px dashed #c7d2fe;
+            animation: fadeUp 2s ease;
+        }
+
+        label {
+            font-weight: bold;
+            color: #4338ca;
+        }
+
+        input, textarea {
+            width: 100%;
+            margin-top: 6px;
+            margin-bottom: 12px;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #c7d2fe;
+            transition: box-shadow 0.3s;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            box-shadow: 0 0 10px #a78bfa;
+        }
+
+        button {
+            padding: 10px 25px;
+            background: linear-gradient(45deg, #8b5cf6, #ec4899);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            font-style: italic;
+            color: #475569;
+            animation: fadeIn 2s ease;
+        }
+
+        /* HIỆU ỨNG */
+        @keyframes gradientMove {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        @keyframes bounce {
+            0%,100% {transform: translateY(0);}
+            50% {transform: translateY(-10px);}
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        @keyframes fadeUp {
+            from {opacity: 0; transform: translateY(30px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        @keyframes slideDown {
+            from {opacity: 0; transform: translateY(-30px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        @keyframes glow {
+            from {text-shadow: 0 0 6px #c084fc;}
+            to {text-shadow: 0 0 18px #a855f7;}
+        }
+
+        @keyframes zoomIn {
+            from {opacity: 0; transform: scale(0.9);}
+            to {opacity: 1; transform: scale(1);}
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>Ngày Nhà giáo Việt Nam</h1>
+    <h2>Báo tường lớp 12A7</h2>
+
+    <p>
+        Ngày Nhà giáo Việt Nam 20/11 là dịp để chúng em bày tỏ
+        lòng biết ơn sâu sắc tới những người thầy, người cô
+        đã tận tâm dìu dắt chúng em trên con đường tri thức.
+    </p>
+
+    <hr>
+
+    <h3>Chủ đề: Tôn sư trọng đạo</h3>
+    <p>
+        Thầy cô không chỉ truyền đạt cho chúng em những tri thức quý báu trên trang sách, mà còn kiên nhẫn dạy chúng em cách sống nhân ái, cách làm người tử tế, hun đúc nhân cách và âm thầm nuôi dưỡng, chắp cánh cho những ước mơ đẹp đẽ của chúng em bay xa trên con đường tương lai.
+    </p>
+
+        <div class="images">
+        <img src="https://i.imgur.com/GWJYcGh.png" alt="Hoạt động nhà trường">
+        <img src="https://i.imgur.com/qt0r7Vb.jpeg" alt="Tập thể giáo viên">
+        <img src="https://i.imgur.com/lCSCyAf.png" alt="Học sinh trường Nguyễn Bỉnh Khiêm">
+    </div>
+
+    <h3 style="text-align:center; margin-top:20px;">Video tri ân thầy cô</h3>
+
+    <div class="video-box">
+        <iframe 
+            height="315"
+            src="https://www.youtube.com/embed/o4jczZEoVQo"
+            title="Video tri ân thầy cô"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+
+    <div class="form-box">
+        <h3>Lời tri ân thầy cô</h3>
+        <label>Họ và tên</label>
+        <input type="text">
+
+        <label>Cảm nghĩ</label>
+        <textarea rows="4"></textarea>
+
+        <button>Gửi</button>
+    </div>
+
+    <footer>
+        Trang web báo tường chào mừng Ngày Nhà giáo Việt Nam 20/11 – Lớp 12A7
+    </footer>
+
+</div>
+</body>
+</html>
